@@ -8,7 +8,7 @@
 
     &lt;description&gt;
 
-    * &lt;topic_name&gt; (&lt;in/out&gt;): &lt;type&gt;
+    * &lt;topic_name&gt; (&lt;in | out&gt;): &lt;type&gt;
     * ...
 
 ## Usage ##
