@@ -4,7 +4,7 @@
 This package ...
 
 ## Nodes ##
-* * <node_name> *
+* *<node_name>*
 
     <description>
 
@@ -12,7 +12,7 @@ This package ...
     * ...
 
 ## Usage ##
-* * <example> *
+* *<example>*
     1. roscore
     2. rosrun <package_name> <node_name> [params]
     3. ...
