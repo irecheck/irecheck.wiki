@@ -5,5 +5,6 @@ This is the iReCheck Project wiki.
 * [irecheck](https://...): main package with irecheck launch files.
 
 ## Usage ##
-* Check [here](https://bitbucket.org/Ds4/hri/wiki/GIT) for the GIT rules.
+* Check [here](https://github.com/irecheck/irecheck/wiki/Git-cheat-sheet) for a Git cheat sheet.
 * Check [here](http://en.wikipedia.org/wiki/Markdown) for the wiki coding standard.
+* Check [here](https://www.doxygen.nl/manual/docblocks.html) for Doxygen documentation
