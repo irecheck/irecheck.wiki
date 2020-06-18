@@ -1,22 +1,22 @@
-# <package_name> Package #
+# &lt;package_name&gt; Package #
 
 ## Overview ##
 This package ...
 
 ## Nodes ##
-* *<node_name>*
+* *&lt;node_name&gt;*
 
-    <description>
+    &lt;description&gt;
 
-    * <topic_name> (<in/out>): <type>
+    * &lt;topic_name&gt; (&lt;in/out&gt;): &lt;type&gt;
     * ...
 
 ## Usage ##
-* *<example>*
+* *&lt;example&gt;*
     1. roscore
-    2. rosrun <package_name> <node_name> [params]
+    2. rosrun &lt;package_name&gt; &lt;node_name&gt; [params]
     3. ...
 
 ## Dependencies ##
-* <dependency_name>: <description>
+* &lt;dependency_name&gt;: &lt;description&gt;
     [install procedures]
