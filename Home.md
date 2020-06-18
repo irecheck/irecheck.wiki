@@ -1,5 +1,5 @@
 # Welcome! #
-This is a generic HRI framework based on ROS.
+This is the iReCheck Project wiki.
 
 ## Packages ##
 * [irecheck](https://...): main package with irecheck launch files.
