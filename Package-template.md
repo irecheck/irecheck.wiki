@@ -1,7 +1,7 @@
 # &lt;package_name&gt; Package #
 
 ## Overview ##
-This package ...
+&lt;description&gt;
 
 ## Nodes ##
 * *&lt;node_name&gt;*
