@@ -26,7 +26,7 @@
     2. rosrun &lt;package_name&gt; &lt;node_name&gt; [params]
     3. ...
 
-## Dependencies ##
+## Dependencies ##
 * &lt;dependency_name&gt;: &lt;description&gt;
 
     [install procedures]
