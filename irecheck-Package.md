@@ -14,7 +14,8 @@ This package stores ...
     * &lt;service_name&gt; (&lt;service | client&gt;): &lt;type&gt; - &lt;description&gt;
 
 ## Launch Files ##
-* *&lt;launch_file_name&gt;*
+
+* *&lt;launchfile_name&gt;*
 
     &lt;description&gt;
 
