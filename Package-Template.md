@@ -8,8 +8,17 @@
 
     &lt;description&gt;
 
-    * &lt;topic_name&gt; (&lt;in | out&gt;): &lt;type&gt;
-    * ...
+    * &lt;parameter_name&gt;: &lt;type&gt; - &lt;description&gt;
+
+    * &lt;topic_name&gt; (&lt;publisher | subscriber&gt;): &lt;type&gt; - &lt;description&gt;
+    * &lt;service_name&gt; (&lt;service | client&gt;): &lt;type&gt; - &lt;description&gt;
+
+## Launch Files ##
+* *&lt;launch_file_name&gt;*
+
+    &lt;description&gt;
+
+    * &lt;parameter_name&gt;: &lt;type&gt; - &lt;description&gt;
 
 ## Usage ##
 * *&lt;example&gt;*
