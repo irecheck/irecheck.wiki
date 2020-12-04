@@ -30,6 +30,13 @@ This package stores files related to QTrobot behavior control, including behavio
 
      Connect your computer and robot according to the [manual of QTrobot](https://docs.luxai.com/user-manual/),especially the 8th part.
 
+* *&lt;clone the repotory of irecheck_qtrobot_addons in the robot&gt;*
+     
+     Connect to the qtrobot's wifi, and then follow these steps:
+ 
+       $ git clone https://github.com/irecheck/irecheck_qtrobot_addons.git
+       $ scp -r ~/yourpath/irecheck_qtrobot_addons/emotions qtrobot@qtrobot:~/robot/data/
+       $ scp -r ~/yourpath/irecheck_qtrobot_addons/gestures qtrobot@qtrobot:~/robot/data/
 * *&lt;run flask server&gt;*
 
      This program is called by the flask server, so you need run the flask server program in the interface folder of the irecheck package.
