@@ -3,6 +3,7 @@ This is the iReCheck Project wiki.
 
 ## Packages ##
 * [irecheck](https://...): package with irecheck files...
+* [platforms](https://github.com/irecheck/irecheck/wiki/Platforms-Package): package with qtrobot's behavior control program
 
 ## Usage ##
 * Check [here](https://github.com/irecheck/irecheck/wiki/Git-cheat-sheet) for a Git cheat sheet.
