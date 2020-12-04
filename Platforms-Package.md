@@ -45,9 +45,9 @@ This package stores files related to QTrobot behavior control, including behavio
        $ python flask_test_server.py
 * *&lt;open the WOZ interface&gt;*
 
-      Check your ip adresse by 
-       $ ifconfig
-      Then open a web browser, entry the adresse: YourIp:5000. You will see the WOZ interface.
+     Check your ip adresse by 
+      `$ ifconfig`.
+     Then open a web browser, entry the adresse: `YourIp:5000`. You will see the WOZ interface.
      
 
 ## Dependencies ##
